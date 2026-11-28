@@ -2,6 +2,12 @@
 
 单文件 three.js 3D 场景:白瓷咖啡杯、咖啡液面、托盘,以及斜靠在杯壁上的金山 logo 牌。支持拖动旋转、滚轮缩放。
 
+## 在线演示
+
+https://xieansecn.github.io/kingsoft-coffee-three.js-logo/
+
+通过 GitHub Pages 从 `main` 分支根目录直接发布:根路径 `index.html` 跳转到 `coffee-cup.html`,`node_modules/three` 已提交进仓库,因此线上无需安装或构建。
+
 ## 运行
 
 页面通过 importmap 以 ES module 方式加载 `node_modules` 里的 three,**必须经 HTTP 打开**,直接双击 `file://` 无法运行。

@@ -32,3 +32,9 @@ package.json             依赖:three
 - 瓷质:`MeshPhysicalMaterial` clearcoat;环境反射:`RoomEnvironment` + PMREM
 - 阴影:PCFSoft 软阴影,地面用 `ShadowMaterial` 只接阴影
 - 色调映射:ACES Filmic
+
+## 版权与许可
+
+- 本仓库代码(`coffee-cup.html`、`README.md`、`package.json` 等)采用 MIT License,详见 [LICENSE](LICENSE)。
+- `coffee-assets/` 下的金山 logo 及 logo 牌面图片,以及其中包含的"金山"名称与标识,**版权归金山公司(Kingsoft)所有,不属于本仓库 LICENSE 的授权范围**,不随代码一同授权。此处仅作 three.js 场景演示用途引用,与代码许可无关。
+- 若权利人认为本仓库内容侵犯其权利,请联系仓库所有者(仓库 Issues 或 xieansecn@163.com),核实后将立即删除相关内容。
